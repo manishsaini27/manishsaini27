@@ -2,7 +2,7 @@
 # Hi there, I'm Manish Saini 👋
 
 <h3 align="center">
-Turning ideas into code, one commit at a time. 🚀
+Turning ideas into code 🚀
 </h3>
 
 ---
